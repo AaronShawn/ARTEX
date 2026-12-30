@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/artex/traffic"
+	"github.com/AaronShawn/ARTEX/traffic"
 )
 
 func TestGatewaySyncAndNonHTTPTrafficAPIs(t *testing.T) {

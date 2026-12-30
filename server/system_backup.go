@@ -18,7 +18,7 @@ import (
 	"sync"
 	"time"
 
-	pgdb "github.com/Autumn-27/artex/db"
+	pgdb "github.com/AaronShawn/ARTEX/db"
 	"github.com/klauspost/compress/zstd"
 )
 

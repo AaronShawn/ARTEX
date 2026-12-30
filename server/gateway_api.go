@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Autumn-27/artex/internal/sandbox"
-	"github.com/Autumn-27/artex/traffic"
+	"github.com/AaronShawn/ARTEX/internal/sandbox"
+	"github.com/AaronShawn/ARTEX/traffic"
 )
 
 // authorizeGatewayRequest authenticates internal requests from artex-gateway.

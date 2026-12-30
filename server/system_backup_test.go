@@ -6,7 +6,7 @@ import (
 	"database/sql"
 	"encoding/json"
 	"fmt"
-	pgdb "github.com/Autumn-27/artex/db"
+	pgdb "github.com/AaronShawn/ARTEX/db"
 	"io"
 	"net/http/httptest"
 	"net/url"

@@ -15,11 +15,11 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/Autumn-27/artex/db"
+	"github.com/AaronShawn/ARTEX/db"
 	"sync/atomic"
 	"testing"
 
-	"github.com/Autumn-27/artex/traffic"
+	"github.com/AaronShawn/ARTEX/traffic"
 )
 
 func TestContainerProxyPoolModeAndRotation(t *testing.T) {

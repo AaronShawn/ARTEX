@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
+	"github.com/AaronShawn/ARTEX/agent"
+	"github.com/AaronShawn/ARTEX/db"
 	actool "github.com/Autumn-27/norma/tool"
 )
 

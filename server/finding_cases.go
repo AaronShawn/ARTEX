@@ -11,8 +11,8 @@ import (
 	"net/http"
 	"strconv"
 	"strings"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/intercept"
+	"github.com/AaronShawn/ARTEX/db"
+	"github.com/AaronShawn/ARTEX/intercept"
 	actool "github.com/Autumn-27/norma/tool"
 )
 

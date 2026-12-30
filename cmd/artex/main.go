@@ -16,12 +16,12 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/config"
-	"github.com/Autumn-27/artex/internal/dockerproxy"
-	"github.com/Autumn-27/artex/internal/toolguard"
-	"github.com/Autumn-27/artex/selfupdate"
-	"github.com/Autumn-27/artex/server"
+	"github.com/AaronShawn/ARTEX/agent"
+	"github.com/AaronShawn/ARTEX/config"
+	"github.com/AaronShawn/ARTEX/internal/dockerproxy"
+	"github.com/AaronShawn/ARTEX/internal/toolguard"
+	"github.com/AaronShawn/ARTEX/selfupdate"
+	"github.com/AaronShawn/ARTEX/server"
 )
 
 // version is the build version, injected at release time via

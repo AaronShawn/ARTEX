@@ -11,10 +11,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/internal/netguard"
-	"github.com/Autumn-27/artex/internal/sandbox"
-	"github.com/Autumn-27/artex/traffic"
+	"github.com/AaronShawn/ARTEX/agent"
+	"github.com/AaronShawn/ARTEX/internal/netguard"
+	"github.com/AaronShawn/ARTEX/internal/sandbox"
+	"github.com/AaronShawn/ARTEX/traffic"
 )
 
 const settingSandboxOverrides = "sandbox_settings_json"

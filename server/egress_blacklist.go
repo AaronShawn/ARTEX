@@ -11,8 +11,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/traffic"
+	"github.com/AaronShawn/ARTEX/db"
+	"github.com/AaronShawn/ARTEX/traffic"
 )
 
 const (

@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/Autumn-27/artex/db"
+	"github.com/AaronShawn/ARTEX/db"
 )
 
 var goalAddedRe = regexp.MustCompile(`goal added: (\d+)`)

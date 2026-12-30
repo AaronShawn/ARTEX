@@ -3,7 +3,7 @@ package server
 import (
 	"testing"
 
-	"github.com/Autumn-27/artex/db"
+	"github.com/AaronShawn/ARTEX/db"
 )
 
 func TestTranslateAssetInterceptRules(t *testing.T) {

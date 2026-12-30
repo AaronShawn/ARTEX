@@ -18,8 +18,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Autumn-27/artex/internal/httpidentity"
-	"github.com/Autumn-27/artex/internal/netguard"
+	"github.com/AaronShawn/ARTEX/internal/httpidentity"
+	"github.com/AaronShawn/ARTEX/internal/netguard"
 	actool "github.com/Autumn-27/norma/tool"
 	"golang.org/x/net/html"
 )

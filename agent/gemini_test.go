@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Autumn-27/artex/llmrec"
+	"github.com/AaronShawn/ARTEX/llmrec"
 	"github.com/Autumn-27/norma/llm"
 )
 

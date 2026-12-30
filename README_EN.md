@@ -16,6 +16,8 @@ AI Autonomous Penetration Testing System (Go Backend + Next.js Frontend)
 
 ---
 
+> **Original Source & Attribution**: ARTEX was originally created and open-sourced at [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) and is now continued by its original developer at [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX). This repository, [AaronShawn/ARTEX](https://github.com/AaronShawn/ARTEX), is a copy of `RuoJi6/ARTEX` that preserves the original commit history, the AGPL-3.0 license, and all upstream attribution; only repository self-references were updated to point to this repository. See [ATTRIBUTION.md](ATTRIBUTION.md) for full provenance and change details.
+
 > **ChainReactors Open Source Guardian Program**: Free CYBER AI security testing credits worth ¥30,000/month (3 months complimentary) for open-source infrastructure projects, with hands-on remediation assistance from our security team — zero-barrier support for the open-source community.
 > Link: [chainreactors.ai/guardian](https://www.chainreactors.ai/guardian/)
 
@@ -110,7 +112,7 @@ The release workflow directly calls `demo.yml` because releases created with `GI
 ### Option 1: One-Click Install Script (Recommended)
 
 ```bash
-git clone https://github.com/RuoJi6/ARTEX.git
+git clone https://github.com/AaronShawn/ARTEX.git
 cd ARTEX
 ./install.sh
 ```
@@ -130,7 +132,7 @@ Once started, open **http://localhost:8787** (first visit redirects to `/setup` 
 ### Option 2: Docker Compose (Manual)
 
 ```bash
-git clone https://github.com/RuoJi6/ARTEX.git
+git clone https://github.com/AaronShawn/ARTEX.git
 cd ARTEX
 cp .env.example .env          # Set POSTGRES_PASSWORD, ARTEX_HOST_DATA_DIR, ARTEX_GATEWAY_TOKEN
 docker compose up -d          # Starts postgres + docker-socket-proxy + artex + artex-gateway
@@ -150,7 +152,7 @@ Remote MCP servers can use `http` (Streamable HTTP) or `sse` (legacy SSE) in Sys
 
 ### Option 3: Prebuilt Binaries (Releases)
 
-Download the archive for your platform from [Releases](https://github.com/RuoJi6/ARTEX/releases). Extracting gives `artex` + `start.sh` (`start.bat` on Windows) + `skills/` + `config.example.json`. Choose `linux-arm64` for Linux ARM64 (including ARM64 Kali) or `linux-amd64` for x86_64:
+Download the archive for your platform from [Releases](https://github.com/AaronShawn/ARTEX/releases). Extracting gives `artex` + `start.sh` (`start.bat` on Windows) + `skills/` + `config.example.json`. Choose `linux-arm64` for Linux ARM64 (including ARM64 Kali) or `linux-amd64` for x86_64:
 
 ```bash
 cp config.example.json config.json   # Configure database connection
@@ -212,7 +214,7 @@ Under **System Settings → System & Account → Backup & Migration**:
 
 Open **System Settings** (`/system/settings`) and use the **Version and Updates** card to check and install updates without logging into the server.
 
-Builds from this repository check the latest stable GitHub Release on `RuoJi6/ARTEX`, skipping drafts and pre-releases. Legacy upstream builds point to the original repository, so the first switch requires manually installing a build from this repository; subsequent higher semver releases can be upgraded directly in the UI. Pushing to `main` or pushing a tag without publishing a GitHub Release does not produce an installable update.
+Builds from this repository check the latest stable GitHub Release on `AaronShawn/ARTEX`, skipping drafts and pre-releases. Legacy upstream builds point to the original repository, so the first switch requires manually installing a build from this repository; subsequent higher semver releases can be upgraded directly in the UI. Pushing to `main` or pushing a tag without publishing a GitHub Release does not produce an installable update.
 
 Clicking **Update** downloads the platform package → verifies `SHA256SUMS` → smoke-tests the new binary with `-h` → stages `artex.new` → exits so `start.sh` / `start.bat` restarts and swaps the binary. The UI automatically waits for the new version and refreshes.
 
@@ -258,7 +260,7 @@ curl --fail http://127.0.0.1:8787/api/health
 docker compose logs --tail=50 artex
 ```
 
-Keep the original deployment directory and Compose project name so `./data`, `./skills`, and the PostgreSQL volume remain attached. After migration, ARTEX checks `RuoJi6/ARTEX` for online updates.
+Keep the original deployment directory and Compose project name so `./data`, `./skills`, and the PostgreSQL volume remain attached. After migration, ARTEX checks `AaronShawn/ARTEX` for online updates.
 
 For an initial binary-only migration of an existing ARM64 container (e.g. `artex-artex-1`), verify the downloaded zip against `SHA256SUMS`, back up `/app/artex`, and replace it:
 
@@ -310,7 +312,7 @@ docker compose up -d --remove-orphans
 
 ### Option 4: Prebuilt Binaries (Releases)
 
-Download the new zip from [Releases](https://github.com/RuoJi6/ARTEX/releases), stop the running process, overwrite `artex` and `skills/` (keeping `config.json` and `data/`), and restart:
+Download the new zip from [Releases](https://github.com/AaronShawn/ARTEX/releases), stop the running process, overwrite `artex` and `skills/` (keeping `config.json` and `data/`), and restart:
 
 ```bash
 cp -r <extracted-dir>/skills ./ && cp <extracted-dir>/artex ./
@@ -718,7 +720,7 @@ https://github.com/oritera/Cairn
 
 ### Open-Source License
 
-This project is forked from [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) with original commit history and upstream attribution preserved, and is maintained by [ChainReactors](https://www.chainreactors.ai). For personal learning and academic research, it is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**—see [LICENSE](LICENSE) in the repository root for full terms.
+This project originates from [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) (original author: Autumn-27) and is continued by its original developer at [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX); this repository, [AaronShawn/ARTEX](https://github.com/AaronShawn/ARTEX), is a copy that preserves the original commit history and upstream attribution. For personal learning and academic research, it is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**—see [LICENSE](LICENSE) in the repository root for full terms. Upstream ChainReactors branding, commercial licensing, and contribution notices below are retained verbatim.
 
 Anyone may freely use, modify, and distribute this project, provided that **derivative works are also open-sourced under AGPL-3.0**; in particular, **if you modify this project and make it available to users over a network (such as an online service), you must provide the complete corresponding source code to those users**.
 
@@ -726,7 +728,7 @@ Anyone may freely use, modify, and distribute this project, provided that **deri
 
 **Contribution Notice**: By submitting a Pull Request, you agree that your contributions may be used under both AGPL-3.0 and the project's commercial license.
 
-**ARTEX (forked from [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX)), maintained by [ChainReactors](https://www.chainreactors.ai)**
+**ARTEX (originally [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX), continued at [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX), this copy at [AaronShawn/ARTEX](https://github.com/AaronShawn/ARTEX))**
 
 > ⚠️ **Important Notice**: Open-source licenses themselves do not restrict field of use. The usage restrictions and disclaimer below represent additional terms and declarations from the authors—please abide by them strictly.
 

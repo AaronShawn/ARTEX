@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/artex/agent"
+	"github.com/AaronShawn/ARTEX/agent"
 )
 
 func TestProhibitedTargetsSettingRoundTrip(t *testing.T) {

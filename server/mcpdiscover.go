@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/internal/sandbox"
-	"github.com/Autumn-27/artex/mcphttp"
+	"github.com/AaronShawn/ARTEX/db"
+	"github.com/AaronShawn/ARTEX/internal/sandbox"
+	"github.com/AaronShawn/ARTEX/mcphttp"
 	actool "github.com/Autumn-27/norma/tool"
 )
 

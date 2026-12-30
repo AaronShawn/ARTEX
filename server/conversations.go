@@ -13,11 +13,11 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/Autumn-27/artex/agent"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/intercept"
-	"github.com/Autumn-27/artex/internal/sandbox"
-	"github.com/Autumn-27/artex/sidequestion"
+	"github.com/AaronShawn/ARTEX/agent"
+	"github.com/AaronShawn/ARTEX/db"
+	"github.com/AaronShawn/ARTEX/intercept"
+	"github.com/AaronShawn/ARTEX/internal/sandbox"
+	"github.com/AaronShawn/ARTEX/sidequestion"
 	"github.com/Autumn-27/norma/llm"
 )
 

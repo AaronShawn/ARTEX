@@ -12,8 +12,8 @@ import (
 	"strings"
 	"testing"
 	"time"
-	"github.com/Autumn-27/artex/db"
-	"github.com/Autumn-27/artex/internal/sandbox"
+	"github.com/AaronShawn/ARTEX/db"
+	"github.com/AaronShawn/ARTEX/internal/sandbox"
 )
 
 func TestEnsureBrowserMCPArgs(t *testing.T) {
