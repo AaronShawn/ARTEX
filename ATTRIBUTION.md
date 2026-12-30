@@ -42,4 +42,5 @@ This repository is based on the `v0.3.44` snapshot of `RuoJi6/ARTEX` (commit `8f
 ## 说明 / Notes
 
 - 自动更新检查现已指向 `AaronShawn/ARTEX` 的 GitHub Releases；在该仓库发布正式 Release 之前，页面更新检查会提示暂无可用版本，这属预期行为。 / The self-update check now targets GitHub Releases of `AaronShawn/ARTEX`; until releases are published there, update checks will report no release available.
+- Go 依赖（含 `github.com/Autumn-27/norma v0.4.3`）已通过 `go mod vendor` 存放于 `vendor/` 目录，本仓库可在无网络环境下直接 `go build -mod=vendor ./...` 构建，不再依赖上游模块仓库的可达性；各依赖的许可证文件随源码保留在 `vendor/` 中。 / Go dependencies (including `github.com/Autumn-27/norma v0.4.3`) are vendored under `vendor/` via `go mod vendor`, so the project builds offline with `go build -mod=vendor ./...` without depending on the upstream module repository; each dependency's license files remain in `vendor/`.
 - 本仓库与 Autumn-27、RuoJi6 及 ChainReactors 无隶属关系，仅为遵循 AGPL-3.0 的副本分发。 / This repository is not affiliated with Autumn-27, RuoJi6, or ChainReactors; it is a redistributed copy complying with AGPL-3.0.
